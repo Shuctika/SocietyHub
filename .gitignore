@@ -1,0 +1,59 @@
+
+# ==============================
+# Frontend (React + Vite)
+# ==============================
+
+Frontend/node_modules/
+Frontend/dist/
+Frontend/dist-ssr/
+Frontend/.env
+Frontend/.env.*
+!Frontend/.env.example
+
+# Logs
+Frontend/*.log
+Frontend/npm-debug.log*
+Frontend/yarn-debug.log*
+Frontend/pnpm-debug.log*
+
+# ==============================
+# Backend (.NET)
+# ==============================
+
+**/bin/
+**/obj/
+**/.vs/
+**/*.user
+**/*.suo
+**/*.cache
+
+# Local development settings
+UserLogin.Apis/appsettings.Development.json
+UserLogin.Apis/appsettings.*.Development.json
+
+# User secrets
+**/secrets.json
+
+# ==============================
+# IDE
+# ==============================
+
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# ==============================
+# OS files
+# ==============================
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Build files
+# ==============================
+
+*.dll
+*.pdb
+*.cache
